@@ -8,5 +8,9 @@ public class EmployeeController {
 	public void display() {
 		System.out.println("Happy new year 2027..!");
 	}
+	
+	public void show() {
+		System.out.println("Happy new year 2027..!!!!!");
+	}
 
 }
